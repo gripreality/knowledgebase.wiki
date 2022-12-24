@@ -7,7 +7,7 @@
 
 ***
 
-Nema 23 Bipolar 1.8deg 1.9Nm (269oz.in) 3A 3.36V 57x57x76mm 4 Wires
+**Nema 23 Bipolar 1.8deg 1.9Nm (269oz.in) 3A 3.36V 57x57x76mm 4 Wires**
 
 **Electrical Specification**
 * Manufacturer Part Number: 23HS30-3004S
